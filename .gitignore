@@ -14,3 +14,6 @@ venv/
 Thumbs.db
 .idea/
 .vscode/
+
+# README preview image
+!assets/preview.png

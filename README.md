@@ -2,6 +2,8 @@
 
 Turn a structured JSON file into a polished, phone-readable **single-page PDF** briefing.
 
+![One-page brief PDF preview](assets/preview.png)
+
 `render_brief_pdf.py` lays out a daily brief, weekly review, or status snapshot as an editorial one-page PDF: a header with an optional badge, a summary callout, up to four KPI cards, and rows of section cards that can hold bullet lists, short paragraphs, compact tables, and footer links. It uses only the Python standard library, headless Chrome/Chromium, and `pdfinfo`.
 
 It escapes all input text and turns only `http`/`https` links into clickable links.
