@@ -1,0 +1,163 @@
+{
+  "kicker": "Morning Brief",
+  "title": "Monday, March 2, 2026",
+  "subtitle": "San Francisco, CA · 7:00 AM PST",
+  "badge": {
+    "text": "64° / 49° · Partly cloudy",
+    "tone": "neutral"
+  },
+  "summary_label": "Today at a glance",
+  "summary": "A **light calendar** with one client call at 10:30 AM. Rain is expected after 4 PM, and the *library hold* is ready for pickup. See the [city transit alerts](https://example.com/transit) before commuting.",
+  "metrics": [
+    {
+      "label": "Meetings",
+      "value": "3",
+      "note": "First at 10:30 AM",
+      "tone": "neutral"
+    },
+    {
+      "label": "Tasks due",
+      "value": "5",
+      "note": "2 marked high priority",
+      "tone": "warn"
+    },
+    {
+      "label": "Inbox",
+      "value": "12",
+      "note": "4 need a reply",
+      "tone": "neutral"
+    },
+    {
+      "label": "Budget left",
+      "value": "$1,240",
+      "note": "March household",
+      "tone": "good"
+    }
+  ],
+  "layout": [
+    [
+      {
+        "title": "Schedule",
+        "tag": "3 events",
+        "tag_tone": "neutral",
+        "items": [
+          {
+            "lead": "10:30 AM",
+            "text": "Client check-in call ([agenda](https://example.com/agenda))."
+          },
+          {
+            "lead": "01:00 PM",
+            "text": "Design review with the product team.",
+            "tone": "neutral"
+          },
+          {
+            "lead": "05:30 PM",
+            "text": "Evening run — move earlier if rain starts.",
+            "tone": "warn"
+          }
+        ]
+      },
+      {
+        "title": "Priorities",
+        "tag": "Focus",
+        "tag_tone": "good",
+        "items": [
+          {
+            "text": "Send the **quarterly summary** draft for review.",
+            "tone": "alert"
+          },
+          {
+            "text": "Renew the `example.com` domain before Friday.",
+            "tone": "warn"
+          },
+          {
+            "text": "Reply to the apartment maintenance request."
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Upcoming bills",
+        "table": {
+          "headers": [
+            "Item",
+            "Due",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Internet",
+              "Mar 8",
+              {
+                "text": "$65.00",
+                "align": "right"
+              }
+            ],
+            [
+              "Phone plan",
+              "Mar 12",
+              {
+                "text": "$40.00",
+                "align": "right"
+              }
+            ],
+            [
+              "Streaming",
+              "Mar 15",
+              {
+                "text": "$12.99",
+                "align": "right"
+              }
+            ]
+          ]
+        },
+        "link": {
+          "label": "Open budget tracker",
+          "url": "https://example.com/budget"
+        }
+      },
+      {
+        "title": "Reading & notes",
+        "paragraphs": [
+          "Finish chapter 4 of the systems-design book tonight, and jot down two questions for Wednesday's study group."
+        ],
+        "items": [
+          {
+            "lead": "Book",
+            "text": "Chapter 4 of 12"
+          },
+          {
+            "lead": "Hold",
+            "text": "Library pickup by Mar 6",
+            "tone": "good"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Heads-up",
+        "tag": "This week",
+        "tag_tone": "neutral",
+        "items": [
+          {
+            "lead": "Tue",
+            "text": "Dentist appointment at 8:15 AM."
+          },
+          {
+            "lead": "Wed",
+            "text": "Study group meets at the downtown library, 6:00 PM."
+          },
+          {
+            "lead": "Fri",
+            "text": "Domain renewal deadline — confirm auto-renew is on.",
+            "tone": "warn"
+          }
+        ]
+      }
+    ]
+  ],
+  "footer_left": "Sample brief · Generated Mar 2, 2026 7:00 AM PST",
+  "footer_right": "Fictional example data"
+}
